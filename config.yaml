@@ -1,0 +1,32 @@
+output_dir: notes
+temp_dir: .cache/bili_notes
+enable_ocr: true
+ocr_interval_seconds: 30
+llm_provider: auto
+llm_temperature: 0.2
+openai_model: gpt-4o-mini
+deepseek_model: deepseek-chat
+deepseek_base_url: https://api.deepseek.com
+language: zh
+max_context_tokens: 8000
+bilibili_request_interval_seconds: 2.0
+bilibili_trust_env_proxy: false
+request_timeout_seconds: 20
+
+retry:
+  max_attempts: 4
+  base_delay_seconds: 1.5
+  max_delay_seconds: 30
+
+downloader:
+  command: yt-dlp
+  sleep_requests_seconds: 2
+
+asr:
+  provider: auto
+  model: whisper-1
+  aliyun_model: paraformer-v2
+  aliyun_task_timeout_seconds: 7200
+  aliyun_poll_interval_seconds: 5
+  chunk_seconds: 1200
+  max_upload_mb: 24
